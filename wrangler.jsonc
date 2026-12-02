@@ -1,0 +1,24 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"main": ".open-next/worker.js",
+	"name": "elozia",
+	"account_id": "e42470d7bddc280efe351e7375c45eca",
+	"compatibility_date": "2026-11-30",
+	"compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+	"assets": {
+		"directory": ".open-next/assets",
+		"binding": "ASSETS"
+	},
+	"services": [
+		{
+			// Self-reference service binding, the service name must match the worker name
+			"binding": "WORKER_SELF_REFERENCE",
+			"service": "elozia"
+		}
+	],
+	"images": {
+		// Otimização do next/image (logo)
+		"binding": "IMAGES"
+	},
+	"observability": { "enabled": true }
+}

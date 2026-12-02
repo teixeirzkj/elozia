@@ -21,3 +21,8 @@ docs/referencias/*.png
 docs/referencias/*.jpg
 docs/referencias/*.jpeg
 docs/referencias/*.webp
+
+# Cloudflare / OpenNext
+.open-next
+.wrangler
+.dev.vars*
